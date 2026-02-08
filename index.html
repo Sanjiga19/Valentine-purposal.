@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Will You Be My Valentine? ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      color: #fff;
+      text-align: center;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.15);
+      padding: 40px 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+      max-width: 360px;
+      width: 90%;
+    }
+    h1 {
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+    }
+    p {
+      font-size: 1rem;
+      margin-bottom: 25px;
+    }
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+    }
+    button {
+      padding: 12px 22px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    .yes {
+      background: #ffeb3b;
+      color: #333;
+      font-weight: bold;
+    }
+    .yes:hover {
+      background: #fff176;
+      transform: scale(1.05);
+    }
+    .no {
+      background: #f44336;
+      color: #fff;
+    }
+    .no:hover {
+      background: #e57373;
+    }
+    .message {
+      margin-top: 25px;
+      font-size: 1.2rem;
+      font-weight: bold;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Will you be my Valentine, Sanjiga? 💖</h1>
+    <p>You make every day special, but Valentine’s Day would be perfect with you.</p>
+    <div class="buttons">
+      <button class="yes" onclick="sayYes()">Yes 💕</button>
+      <button class="no" onclick="sayNo()">No 🙈</button>
+    </div>
+    <div class="message" id="message"></div>
+  </div>
+
+  <script>
+    function sayYes() {
+      const msg = document.getElementById('message');
+      msg.style.display = 'block';
+      msg.innerText = 'Yayyy! ❤️ I can’t wait to celebrate with you 🥰';
+    }
+    function sayNo() {
+      const msg = document.getElementById('message');
+      msg.style.display = 'block';
+      msg.innerText = 'Are you sure? 😢 I’ll still be waiting for your yes 💔';
+    }
+  </script>
+</body>
+</html>
